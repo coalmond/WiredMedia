@@ -1,0 +1,27 @@
+.qc-form {
+    max-width: 300px;
+    padding: 12px;
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+.qc-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+.qc-form input {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 6px;
+}
+#qc_counter {
+    display:block;
+    margin-bottom:10px;
+    color:#666;
+    font-size:12px;
+}
+.qc-form button {
+    padding: 8px 12px;
+    cursor:pointer;
+}
